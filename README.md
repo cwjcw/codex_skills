@@ -1,0 +1,2 @@
+# codex_skills
+为codex量身定制的skills，适合在Windows和Ubuntu之间无缝切换，且主要为python和mysql服务
